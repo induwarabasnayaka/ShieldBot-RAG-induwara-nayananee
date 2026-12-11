@@ -1,0 +1,28 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info/
+
+# Virtual environment
+.venv/
+
+# API keys and secrets
+.env
+
+# Confidential knowledge base
+ceylon_shield_knowledge_base/
+
+# Generated vector database
+vector_db/
+
+# Provided evaluation dataset
+shieldbot_evaluation_set.csv
+
+# Customer feedback and conversation logs
+shieldbot_feedback.jsonl
+
+# Jupyter-generated files
+.ipynb_checkpoints/

@@ -1,0 +1,36 @@
+# LLM clients
+openai
+litellm
+tiktoken
+
+# LangChain
+langchain-core
+langchain-community
+langchain-openai
+langchain-chroma
+langchain-huggingface
+langchain-text-splitters
+
+# Vector store / embeddings
+chromadb
+sentence-transformers
+
+# Data / visualization
+numpy
+pandas
+scikit-learn
+plotly
+
+# App / utilities
+gradio
+python-dotenv
+pydantic
+tenacity
+tqdm
+
+# Notebooks
+ipykernel
+nbformat
+
+pyyaml
+rank-bm25

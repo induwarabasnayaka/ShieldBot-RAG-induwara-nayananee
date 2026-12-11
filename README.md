@@ -158,3 +158,5 @@ The bonus cells are executed after the core evaluation. Their performance is not
 The original course materials are provided by Noob Dev (Pvt) Ltd. and are not distributed with this repository. Obtain them only through authorised course channels. Keep the knowledge base, original evaluation CSV, assignment brief, generated database, API keys and private logs outside version control. Review notebook outputs and generated evaluation files for restricted course content before sharing, and follow the course submission rules.
 
 The demonstration video is submitted separately according to the assignment instructions.
+#   S h i e l d B o t - R A G - i n d u w a r a - n a y a n a n e e  
+ 
